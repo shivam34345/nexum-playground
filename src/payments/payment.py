@@ -1,2 +1,3 @@
 ﻿def process_payment(amount):
-    return amount
+    discount = amount * 0.10
+    return amount - discount
