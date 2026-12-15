@@ -15,6 +15,9 @@ def reserve_inventory(quantity, requested):
     if requested <= 0:
         return "Invalid reservation"
 
+    if requested > 5:
+        return "Maximum reservation limit exceeded"
+
     if requested > quantity:
         return "Insufficient inventory"
 
