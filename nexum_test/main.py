@@ -1,8 +1,8 @@
-from .calculator import add, subtract
+from .calculator import calculate_sum, subtract
 
 
 def calculate():
-    total = add(10, 20)
+    total = calculate_sum(10, 20)
     difference = subtract(20, 10)
 
     return total, difference
